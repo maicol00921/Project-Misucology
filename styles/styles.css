@@ -1,0 +1,588 @@
+@import url('https://fonts.googleapis.com/css2?family=Oswald:wght@200..700&family=Raleway:ital,wght@0,100..900;1,100..900&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&family=Oswald:wght@200..700&family=Raleway:ital,wght@0,100..900;1,100..900&display=swap');
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+html, body {
+  width: 100%;
+  overflow-x: hidden;
+}
+
+
+img {
+  max-width: 100%;
+  height: auto;
+  display: block;
+}
+body {
+
+  font-family: 'Montserrat', sans-serif;
+}
+h1, h2, h3, h4, h5, h6 {
+  font-family: 'Oswald', sans-serif;
+}
+header {
+  display: flex;
+  justify-content: space-between; 
+  align-items: center;
+  background-color: #2c2c2c; 
+  padding: 15px 40px;
+  border-top: 3px solid black;
+}
+
+
+header .logo {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  color: white;
+  font-size: 20px;  
+  font-weight: bold;
+}
+
+header .logo img {
+  width: 80px;  
+  height: auto;
+}
+
+
+header .busqueda img {
+  width: 25px;
+  height: auto;
+  cursor: pointer;
+  transition: transform 0.3s ease;
+}
+.busqueda img:hover{
+transform: scale(1.3);
+}
+
+.Inicio {
+  display: flex;
+  align-items: center;
+  background-image: url('/assets/images/background.png'); 
+  background-size: cover;
+  background-position: center;
+  width: 100%;
+  height: 600px;               
+  color: #fff;
+  padding-left: 10%;           
+}
+
+
+.Inicio .Musicology {
+  max-width: 45%;              
+  display: flex;
+  flex-direction: column;
+  gap: 25px;
+}
+
+
+.Inicio .Musicology h1 {
+  font-size: 80px;             
+  font-weight: bold;
+  text-shadow: 2px 2px 6px rgba(0,0,0,0.6); 
+}
+
+
+.Inicio .Musicology p {
+  font-size: 22px;
+  line-height: 1.8;
+  text-shadow: 1px 1px 4px rgba(0,0,0,0.5);
+  max-width: 600px;
+}
+
+
+.Inicio .Musicology .boton1 {
+  background-color: #ff4d00;
+  color: #fff;
+  border: none;
+  padding: 18px 45px;
+  font-size: 16px;
+  font-weight: bold;
+  cursor: pointer;
+  width: fit-content;
+  transition: background 0.3s ease, transform 0.2s ease;
+}
+
+.Inicio .Musicology .boton1:hover {
+  background-color: #e04300;
+  transform: scale(1.1); 
+}
+
+.DanceTour {
+  background-color: #ff4d00;   
+  color: #fff;
+  padding: 60px 10%;
+  text-align: center;
+}
+
+
+.DanceTour .tour h2 {
+  font-size: 36px;
+  font-weight: bold;
+  margin-bottom: 15px;
+}
+
+
+.DanceTour .tour p {
+  font-size: 18px;
+  line-height: 1.5;
+  margin-bottom: 40px;
+}
+
+.DanceTour .images {
+  display: flex;
+  justify-content: center;
+  gap: 30px;
+}
+
+
+.DanceTour .images div {
+  background-color: #333;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  width: 250px;
+  overflow: hidden;
+  color: #fff;
+}
+
+
+.DanceTour .images img {
+  width: 100%;
+  height: auto;
+  display: block;
+}
+
+
+.DanceTour .images div h3 {
+  font-size: 18px;
+  font-weight: bold;
+  margin: 15px 0 5px;
+}
+
+
+.DanceTour .images div p {
+  font-size: 14px;
+  padding: 0 10px 15px;
+  color: #ddd;
+}
+
+.pricing {
+  background-color: #2c2c2c; 
+  color: white;
+  text-align: center;
+  padding: 60px 20px;
+}
+
+.pricingtext h2 {
+  font-size: 36px;
+  margin-bottom: 15px;
+  font-weight: bold;
+}
+
+.pricingtext p {
+  font-size: 16px;
+  max-width: 650px;
+  margin: 0 auto 50px auto;
+  line-height: 1.5;
+  color: #e0e0e0;
+}
+
+.plans {
+  display: flex;
+  justify-content: center;
+  gap: 30px;
+  flex-wrap: wrap;
+}
+
+.plan {
+  background-color: #ff5500; 
+  color: white;
+  padding: 30px 20px;
+  border-radius: 8px;
+  width: 280px;
+  text-align: center;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.plan:hover {
+  transform: translateY(-10px);
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.3);
+}
+
+.plan img {
+  width: 60px;
+  margin-bottom: 20px;
+}
+
+.plan h3 {
+  font-size: 22px;
+  margin-bottom: 15px;
+  font-weight: bold;
+}
+
+.plan p {
+  font-size: 14px;
+  margin-bottom: 20px;
+}
+
+.plan .precio {
+  background-color: #2c2c2c;
+  color: white;
+  border: none;
+  padding: 12px 25px;
+  border-radius: 4px;
+  font-size: 16px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+
+.plan .precio:hover {
+  background-color: black;
+}
+footer {
+  background-color: #ff5500; 
+  text-align: center;
+  padding: 15px 10px;
+  font-size: 14px;
+  color: white;
+  border-top: 3px solid #2c2c2c;
+}
+
+footer p {
+  margin: 0;
+}
+
+@media (max-width: 1280px) {
+  .Inicio {
+    height: 650px;          
+    padding-left: 6%;
+  }
+
+  .Inicio .Musicology h1 {
+    font-size: 70px;
+  }
+
+  .Inicio .Musicology p {
+    font-size: 18px;
+    max-width: 500px;
+  }
+
+  .DanceTour .images,
+  .pricing .plans {
+    gap: 25px;
+  }
+}
+@media (max-width: 1279px) {
+
+ @media (max-width: 1279px) {
+  .Inicio {
+    width: 100%;          
+    height: auto;
+    padding: 40px 20px;      
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    box-sizing: border-box;   
+  }
+
+  .Inicio .Musicology {
+    max-width: 90%;
+  }
+}
+  .Inicio .Musicology h1 {
+    font-size: 56px;       
+  }
+
+  .Inicio .Musicology p {
+    font-size: 18px;
+    max-width: 600px;
+    margin: 0 auto;           
+  }
+
+  .Inicio .Musicology .boton1 {
+    margin: 0 auto;          
+  }
+
+
+
+  .DanceTour .tour {
+    text-align: center;
+    margin-bottom: 40px;
+  }
+
+  .DanceTour .images {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 25px;
+  }
+
+  .DanceTour .images div {
+    max-width: 280px;
+    flex: 1 1 280px;          
+  }
+
+  .pricing .pricingtext {
+    text-align: center;
+    margin-bottom: 40px;
+  }
+
+  .pricing .plans {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 25px;
+  }
+
+  .pricing .plan {
+    max-width: 300px;
+    flex: 1 1 280px;
+  }
+}
+
+
+@media (max-width: 920px) {
+
+  .Inicio {
+    width: 100%;
+    height: auto;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    padding: 40px 20px; 
+    box-sizing: border-box;
+  }
+
+  .Inicio .Musicology {
+    max-width: 90%;       
+    gap: 18px;
+  }
+
+  .Inicio .Musicology h1 {
+    font-size: 46px;
+  }
+
+  .Inicio .Musicology p {
+    font-size: 16px;
+    max-width: 520px;
+    margin: 0 auto;
+  }
+
+  .Inicio .Musicology .boton1 {
+    margin: 0 auto;
+    font-size: 15px;
+    padding: 12px 28px;
+  }
+
+  .DanceTour {
+    padding: 40px 20px;
+  }
+
+  .DanceTour .images {
+    display: flex;
+    flex-wrap: wrap;       
+    justify-content: center;
+    gap: 20px;
+  }
+
+  .DanceTour .images div {
+    flex: 1 1 300px;        
+    max-width: 45%;          
+    box-sizing: border-box;
+  }
+
+
+  .pricing {
+    padding: 40px 20px;
+  }
+
+  .pricing .plans {
+    display: flex;
+    flex-wrap: wrap;      
+    justify-content: center;
+    gap: 20px;
+  }
+
+  .pricing .plan {
+    flex: 1 1 300px;
+    max-width: 45%;         
+    box-sizing: border-box;
+  }
+}
+
+@media (max-width: 768px) {
+
+  .Inicio {
+    width: 100%;
+    height: auto;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    padding: 30px 15px;
+    box-sizing: border-box;
+  }
+
+  .Inicio .Musicology {
+    max-width: 95%; 
+    gap: 15px;
+  }
+
+  .Inicio .Musicology h1 {
+    font-size: 38px;   
+  }
+
+  .Inicio .Musicology p {
+    font-size: 15px;
+    line-height: 1.5;
+    max-width: 450px;
+    margin: 0 auto;
+  }
+
+  .Inicio .Musicology .boton1 {
+    font-size: 14px;
+    padding: 10px 22px;
+    margin: 0 auto;
+  }
+
+ .DanceTour{
+    display: none;
+ }
+  
+  .pricing {
+    padding: 30px 15px;
+  }
+
+  .pricing .pricingtext h2 {
+    font-size: 28px;
+  }
+
+  .pricing .pricingtext p {
+    font-size: 15px;
+  }
+
+  .pricing .plans {
+    flex-direction: column; 
+    align-items: center;
+    gap: 20px;
+  }
+
+  .pricing .plan {
+    width: 100%;
+    max-width: 320px;
+  }
+}
+
+@media (max-width: 480px) {
+
+  .Inicio {
+    width: 100%;
+    height: auto;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    padding: 25px 12px;
+    text-align: center;
+  }
+
+  .Inicio .Musicology {
+    max-width: 100%;
+    gap: 12px;
+  }
+
+  .Inicio .Musicology h1 {
+    font-size: 28px;  
+    line-height: 1.2;
+  }
+
+  .Inicio .Musicology p {
+    font-size: 14px;
+    line-height: 1.4;
+    max-width: 300px;
+    margin: 0 auto;
+  }
+
+  .Inicio .Musicology .boton1 {
+    font-size: 13px;
+    padding: 8px 18px;
+    margin: 0 auto;
+  }
+
+  .DanceTour {
+    padding: 25px 12px;
+  }
+
+  .DanceTour .tour h2 {
+    font-size: 24px;
+  }
+
+  .DanceTour .tour p {
+    font-size: 14px;
+  }
+
+  .DanceTour .images {
+    flex-direction: column;
+    align-items: center;
+    gap: 15px;
+  }
+
+  .DanceTour .images div {
+    width: 100%;
+    max-width: 280px; 
+  }
+
+  .DanceTour .images div p {
+    font-size: 13px;
+  }
+
+
+  .pricing {
+    padding: 25px 12px;
+  }
+
+  .pricing .pricingtext h2 {
+    font-size: 24px;
+  }
+
+  .pricing .pricingtext p {
+    font-size: 14px;
+  }
+
+  .pricing .plans {
+    flex-direction: column;
+    align-items: center;
+    gap: 15px;
+  }
+
+  .pricing .plan {
+    width: 100%;
+    max-width: 280px;
+    padding: 20px 15px;
+  }
+
+  .pricing .plan h3 {
+    font-size: 18px;
+  }
+
+  .pricing .plan p {
+    font-size: 13px;
+  }
+
+  .pricing .plan .precio {
+    font-size: 14px;
+    padding: 8px 20px;
+  }
+
+
+  footer {
+    padding: 12px 8px;
+    font-size: 12px;
+  }
+}
